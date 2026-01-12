@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian | The Legend</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            /* THE "SMASHING" OF PURPLES */
+            background: linear-gradient(45deg, #4B0082, #7F00FF, #bf00ff, #240046);
+            background-size: 300% 300%;
+            animation: electricFlow 6s ease infinite;
+            color: white;
+        }
+
+        /* Animation to make the purple feel "alive" */
+        @keyframes electricFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* The Glass Card Container */
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            z-index: 10;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+
+        /* Glowing Orbs behind the card for extra "Electric" feel */
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(40px);
+            z-index: -1;
+            opacity: 0.8;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .orb-1 {
+            width: 150px;
+            height: 150px;
+            background: #FF00CC; /* Neon Pink/Purple */
+            top: -50px;
+            left: -50px;
+        }
+
+        .orb-2 {
+            width: 200px;
+            height: 200px;
+            background: #7F00FF; /* Electric Violet */
+            bottom: -80px;
+            right: -80px;
+            animation-delay: 1s;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(127, 0, 255, 0.5);
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: #e0e0e0;
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #f0f0f0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #fff;
+            color: #7F00FF;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+            background: #f0f0f0;
+        }
+        
+        .footer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+
+        <div class="card">
+            <h1>Brian</h1>
+            <h2>The Legend.</h2>
+            
+            <p>
+                Just a dedicated page to appreciate a seriously cool guy.
+                Life is chaotic, but having a friend like you makes the journey worth it.
+                Thanks for being real.
+            </p>
+
+            <a href="#" class="btn">Respect +</a>
+            
+            <div class="footer">
+                Made with ⚡ and appreciation
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
